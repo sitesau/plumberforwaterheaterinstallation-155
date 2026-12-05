@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1102,
+  "structure": "umbrella",
+  "slug": "plumberforwaterheaterinstallation-155",
+  "project": "water-heater-installation-plumbers-e80b34768cfe7474863c034e0229",
+  "parent_t1_ref": "plumberforwaterheaterinstallation-007",
+  "node_role": "buffer",
+  "money_target": "plumberforwaterheaterinstallation.com",
+  "primary_kw": "water heater installation plumbers",
+  "intended_url": "https://sitesau.github.io/plumberforwaterheaterinstallation-155/",
+  "tier": "T2",
+  "writeback_nonce": "e91b32d7e2b9918d",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/water-heater-installation-plumbers-007/",
+      "anchor": "Water Heater Installation Plumbers: A Practical Quote Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
